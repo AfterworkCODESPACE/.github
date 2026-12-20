@@ -1,5 +1,5 @@
 <a href="https://afterwork.com.tr/">
-  <img src="./afterwork.png" width="100%" alt="Afterwork">
+  <img src="../afterwork.png" width="100%" alt="Afterwork">
 </a><h2 align="center">The hiring operating system that learns how your company hires.</h2>Afterwork gives every open role its own AI agent, Auri. Auri screens applications against your criteria, finds and contacts promising candidates, and handles routine follow-ups in the background to keep the hiring process moving.
 
 You stay in charge. Auri shares its plan, cites the evidence behind each recommendation and asks for your approval before taking any consequential action. Every step is logged so your team can review what happened and why.
